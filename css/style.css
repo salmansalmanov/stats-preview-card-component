@@ -1,5 +1,15 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&display=swap");
 
+:root {
+  /* Sizing */
+  --small-sizing: 1rem;
+  --medium-sizing: 1.5rem;
+  --large-sizing: 2rem;
+
+  /* Color */
+  --white: hsl(0, 0%, 100%);
+}
+
 /* CSS Reset */
 * {
   margin: 0;
@@ -16,4 +26,88 @@ img {
 /* General Styles */
 body {
   font-family: "Inter", sans-serif;
+  background-color: hsl(233, 47%, 7%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: var(--medium-sizing);
+}
+
+/* Default Styles */
+.card {
+  background-color: hsl(244, 37%, 16%);
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.card-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: var(--large-sizing);
+}
+
+.title {
+  color: var(--white);
+  text-align: center;
+}
+
+.purple {
+  color: hsl(277, 64%, 61%);
+}
+
+.description {
+  color: hsla(0, 0%, 100%, 0.75);
+  font-weight: 400;
+  margin-top: var(--small-sizing);
+  text-align: center;
+}
+
+.stats {
+  margin-top: var(--large-sizing);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.stat {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: var(--medium-sizing);
+}
+
+.stat-number {
+  color: var(--white);
+  font-weight: 600;
+}
+
+.stat-label {
+  font-family: "Lexend Deca", sans-serif;
+  color: hsla(0, 0%, 100%, 0.6);
+  font-weight: 400;
+  font-size: 12px;
+  margin-top: 4px;
+  letter-spacing: 1px;
+}
+
+.card-image {
+  position: relative;
+  width: 100%;
+}
+
+.card-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: hsl(277, 64%, 61%, 0.6);
 }
